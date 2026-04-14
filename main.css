@@ -1,0 +1,395 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 1440px;
+  margin: 0 auto;
+  padding: 97px 121px;
+}
+
+.nav__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 43px;
+}
+
+.nav__icons {
+  display: flex;
+  gap: 43px;
+  flex-shrink: 0;
+  margin-top: -60px;
+}
+
+.nav__log {
+  display: flex;
+  align-items: center;
+}
+
+.nav__cart {
+  display: flex;
+  align-items: center;
+}
+
+.hero__wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero__order {
+  padding: 18.5px 24px;
+  border: 2px solid #ffe145;
+  text-align: center;
+}
+
+.hero__orders {
+  display: flex;
+  gap: 24px;
+}
+
+.hero__info {
+  padding-top: 120px;
+  margin-top: -200px;
+}
+.hero__title {
+  font-size: 58px;
+  font-weight: 300px;
+  color: #3f4255;
+}
+
+.img1 {
+  margin-right: -400px;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.img2 {
+  border-radius: 50%;
+  object-fit: cover;
+  animation: spin 10s linear infinite;
+}
+.adress {
+  position: absolute;
+  right: 10%;
+  padding: 24px 48px;
+  background-color: Gray/bg;
+}
+.adress__btn {
+  background-color: #ffe145;
+  position: absolute;
+  left: 90%;
+  padding: 24px 48px;
+}
+.map__title {
+  font-weight: 300px;
+  font-size: 36px;
+  margin-top: 40px;
+  color: #3f4255;
+}
+.map__desc {
+  font-weight: 400px;
+  font-size: 16px;
+  color: #3f4255;
+  text-align: center;
+}
+.logoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+}
+.logo__title {
+  margin-top: 50px;
+  font-weight: 300px;
+  font-size: 36px;
+  color: #3f4255;
+}
+.bg-img {
+  background-image: url("./images/bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.adress__wrapper iframe {
+  border-radius: 12px;
+}
+.wrapper {
+  justify-content: space-between;
+  display: flex;
+}
+
+.log-in {
+  color: rgb(128, 128, 128);
+}
+.cart {
+  position: absolute;
+  color: gray;
+}
+.cards {
+  margin-left: -350px;
+  justify-content: center;
+  display: flex;
+  gap: 24px;
+}
+.catr4 {
+  overflow: hidden;
+}
+.logo8 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.logo8:hover {
+  background-color: peru;
+}
+.logo7 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.logo7:hover {
+  background-color: aqua;
+}
+.logo6 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.logo6:hover {
+  background-color: palegreen;
+}
+.logo5 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.logo5:hover {
+  background-color: orange;
+}
+.logo4 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.logo4:hover {
+  background-color: navy;
+}
+.logo3 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.logo3:hover {
+  background-color: yellow;
+}
+.logo2 {
+  background-color: transparent;
+  transition: background-color 0.3s ease;
+}
+.logo2:hover {
+   transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.logo1 {
+ overflow: hidden;
+}
+.logo1:hover {
+   transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.rec4 {
+  overflow: hidden;
+}
+.rec4:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.rec3 {
+  overflow: hidden;
+}
+.rec3:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.rec2 {
+  overflow: hidden;
+}
+.rec2:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.rec1 {
+  overflow: hidden;
+}
+.rec1:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.cart4:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.catr3 {
+  overflow: hidden;
+}
+.cart3:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.catr2 {
+  overflow: hidden;
+}
+.cart2:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.catr1 {
+  overflow: hidden;
+}
+.cart1:hover {
+  transform: scale(1.1);
+  box-shadow: 0 5px 40px rgba(186, 0, 0, 0.2);
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+.img1 {
+  transform: translate(-100px, -200px);
+}
+.logos {
+  margin-top: 100px;
+}
+.adress__btn {
+  margin-top: -50px;
+}
+.logoes {
+  transform: skewY();
+}
+.adress {
+  margin-top: -50px;
+}
+.card__title {
+  color: gray;
+  font-size: 36px;
+  font-weight: 300px;
+  margin-top: -80px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  margin-right: 70px;
+}
+.photos {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 24px;
+  margin-top: 30px;
+}
+.ins {
+  color: gray;
+}
+.footer {
+  background-color: #3f4255;
+}
+.foot__wrap {
+  justify-content: space-between;
+  display: flex;
+}
+.foot__lists {
+  list-style-type: none;
+  text-decoration: none;
+  color: azure;
+  justify-content: space-between;
+}
+.foot__img {
+  color: white;
+}
+.lists {
+  justify-content: space-between;
+  display: flex;
+  position: absolute;
+  right: 5%;
+  margin-top: -100px;
+  gap: 131px;
+}
+.foot__title {
+  margin-top: 30px;
+  color: white;
+}
+.social__medias {
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  position: absolute;
+  margin-top: 100px;
+}
+.app {
+  margin-top: 30px;
+}
+.foot__logo {
+  margin-top: -60px;
+}
+.foot__desc {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+  gap: 60px;
+  color: white;
+}
+.carts {
+  display: flex;
+  justify-content: space-between;
+  gap: 46px;
+  margin-top: -200px;
+}
+.card__wrap {
+  display: flex;
+}
+.hero__img {
+  margin-top: -200px;
+}
+.name__img {
+  margin-top: 40px;
+  margin-left: 40px;
+}
+.rise__img {
+  margin-top: 40px;
+  margin-left: 40px;
+}
+.union {
+  margin-top: 40px;
+  margin-left: 40px;
+}
+.union1 {
+  margin-top: 40px;
+  margin-left: 40px;
+}
+.map {
+  background-color: #f2f4fa;
+  width: 1500px;
+  height: 200px;
+}
+.info {
+  margin-top: -100px;
+}
+
+.hr {
+  margin-top: 60px;
+}
+
+.map__info {
+  margin-top: 30px;
+  margin-left: 100px;
+}
